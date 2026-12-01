@@ -1,0 +1,4 @@
+Evidence screenshots are selected from the user's supplied captures on 1 December 2026.
+Private interface IP addresses were redacted in the NBNS screenshot. User-specific paths were excluded by cropping.
+The original PCAPNG capture file was not supplied and is therefore not included.
+Review each screenshot for accidental identifiers before public upload.
